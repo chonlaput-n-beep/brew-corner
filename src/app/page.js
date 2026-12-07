@@ -4,9 +4,17 @@ import MenuSection from "@/components/MenuSection";
 import Footer from "@/components/Footer";
 
 const menu = [
+
   { name: "Espresso", price: 60 },
+  { name: "Americano", price: 65 },
+  { name: "Cold Brew", price: 75 },
   { name: "Latte", price: 75 },
+  { name: "Cappuccino", price: 75 },
   { name: "Mocha", price: 80 },
+  { name: "Caramel Macchiato", price: 85 },
+  { name: "Matcha Latte", price: 85 },
+  { name: "Hojicha Latte", price: 85 },
+
 ];
 
 export default function Home() {
