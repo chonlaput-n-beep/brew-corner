@@ -6,7 +6,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 11857,
+      "htmlSize": 17380,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -79,7 +79,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 8586,
+      "htmlSize": 8612,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
